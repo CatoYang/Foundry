@@ -1,0 +1,8 @@
+2025/10/30-14:38:23.916 86c Recovering log #4
+2025/10/30-14:38:23.922 86c Delete type=0 #4
+2025/10/30-14:38:23.922 86c Delete type=3 #2
+2025/10/30-14:38:59.196 3bf8 Level-0 table #9: started
+2025/10/30-14:38:59.196 3bf8 Level-0 table #9: 0 bytes OK
+2025/10/30-14:38:59.198 3bf8 Delete type=0 #7
+2025/10/30-14:38:59.231 3bf8 Manual compaction at level-0 from '!scenes!NUEDEFAULTSCENE0' @ 72057594037927935 : 1 .. '!scenes.tiles!NUEDEFAULTSCENE0.mMxIUI1fXJmrR1zK' @ 0 : 0; will stop at (end)
+2025/10/30-14:38:59.231 3bf8 Manual compaction at level-1 from '!scenes!NUEDEFAULTSCENE0' @ 72057594037927935 : 1 .. '!scenes.tiles!NUEDEFAULTSCENE0.mMxIUI1fXJmrR1zK' @ 0 : 0; will stop at (end)

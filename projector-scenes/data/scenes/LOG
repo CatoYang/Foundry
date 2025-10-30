@@ -1,0 +1,15 @@
+2025/10/30-14:44:15.877 4398 Recovering log #8
+2025/10/30-14:44:15.883 4398 Delete type=0 #8
+2025/10/30-14:44:15.883 4398 Delete type=3 #6
+2025/10/30-14:55:36.780 3bf8 Level-0 table #13: started
+2025/10/30-14:55:36.808 3bf8 Level-0 table #13: 2977 bytes OK
+2025/10/30-14:55:36.810 3bf8 Delete type=0 #11
+2025/10/30-14:55:36.811 3bf8 Manual compaction at level-0 from '!scenes!NUEDEFAULTSCENE0' @ 72057594037927935 : 1 .. '!scenes.tiles!NUEDEFAULTSCENE0.mMxIUI1fXJmrR1zK' @ 0 : 0; will stop at (end)
+2025/10/30-14:55:36.811 3bf8 Manual compaction at level-1 from '!scenes!NUEDEFAULTSCENE0' @ 72057594037927935 : 1 .. '!scenes.tiles!NUEDEFAULTSCENE0.mMxIUI1fXJmrR1zK' @ 0 : 0; will stop at '!scenes!dYnq6Lsh0A8A1eu6' @ 9 : 1
+2025/10/30-14:55:36.811 3bf8 Compacting 1@1 + 1@2 files
+2025/10/30-14:55:36.833 3bf8 Generated table #14@1: 8 keys, 3119 bytes
+2025/10/30-14:55:36.833 3bf8 Compacted 1@1 + 1@2 files => 3119 bytes
+2025/10/30-14:55:36.834 3bf8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/30-14:55:36.834 3bf8 Delete type=2 #5
+2025/10/30-14:55:36.835 3bf8 Delete type=2 #13
+2025/10/30-14:55:36.866 3bf8 Manual compaction at level-1 from '!scenes!dYnq6Lsh0A8A1eu6' @ 9 : 1 .. '!scenes.tiles!NUEDEFAULTSCENE0.mMxIUI1fXJmrR1zK' @ 0 : 0; will stop at (end)

@@ -1,0 +1,16 @@
+{
+  "title": "Projector Scenes",
+  "id": "projector-scenes",
+  "system": "dnd5e",
+  "joinTheme": "minimal",
+  "description": "<p>The world, Projected!</p>",
+  "coreVersion": "13.350",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "systemVersion": "5.1.10",
+  "lastPlayed": "Thu Oct 30 2025 14:55:36 GMT+0800 (Ulaanbaatar Standard Time)",
+  "playtime": 1231,
+  "flags": {}
+}

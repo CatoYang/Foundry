@@ -1,0 +1,8 @@
+2025/10/30-14:44:15.790 538c Recovering log #8
+2025/10/30-14:44:15.797 538c Delete type=0 #8
+2025/10/30-14:44:15.797 538c Delete type=3 #6
+2025/10/30-14:55:36.835 3bf8 Level-0 table #13: started
+2025/10/30-14:55:36.836 3bf8 Level-0 table #13: 0 bytes OK
+2025/10/30-14:55:36.837 3bf8 Delete type=0 #11
+2025/10/30-14:55:36.866 3bf8 Manual compaction at level-0 from '!folders!NCOc6wpAiLLEmkG3' @ 72057594037927935 : 1 .. '!folders!uhKu0RpJ3vkzMOf2' @ 0 : 0; will stop at (end)
+2025/10/30-14:55:36.866 3bf8 Manual compaction at level-1 from '!folders!NCOc6wpAiLLEmkG3' @ 72057594037927935 : 1 .. '!folders!uhKu0RpJ3vkzMOf2' @ 0 : 0; will stop at (end)
